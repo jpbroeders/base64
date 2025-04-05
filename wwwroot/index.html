@@ -1,0 +1,24 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Base64 Converter</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="inputArea" class="container">
+        <div class="button-row">
+            <button id="clearButton">Clear</button>
+            <button id="encodeButton">Encode to Base64</button>
+            <button id="decodeButton">Decode from Base64</button>
+        </div>
+        <textarea id="rawText" placeholder="Paste your text here..."></textarea>
+    </div>
+    <div id="outputArea" class="container">
+        <button id="copyButton">Copy</button>
+        <pre id="convertedText"></pre>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
